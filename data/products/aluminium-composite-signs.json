@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "aluminium-composite-signs",
+    "name": "Aluminium Composite Signs (Dibond)",
+    "specs": {
+      "size": "A4",
+      "stock": "3mm Aluminium Composite",
+      "corners": "Square Corners",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "dibond_3mm_a4_ss",
+        "name": "A4 3mm Aluminium Composite — Single Sided",
+        "quantities": [
+          1,
+          2,
+          3
+        ],
+        "prices": {
+          "1": 39.99,
+          "2": 45.99,
+          "3": 50.99
+        },
+        "costs": {
+          "1": 24.79,
+          "2": 28.13,
+          "3": 31.64
+        }
+      }
+    ]
+  }
+]

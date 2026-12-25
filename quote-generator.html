@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Quote Generator | Musely Studio</title>
+    <link rel="stylesheet" href="./css/quote.css" />
+  </head>
+  <body class="ms-quote-page">
+    <!-- Top Internal Toolbar (Hidden in A4 PDF) -->
+    <header class="ms-topbar no-print">
+      <div class="ms-topbar-left">
+        <span class="ms-topbar-badge">INTERNAL TOOL</span>
+        <h1>Musely Studio — Quote Generator</h1>
+      </div>
+      <div class="ms-topbar-actions">
+        <label
+          class="ms-btn ms-btn-secondary"
+          for="logoUploadInput"
+          title="Optional: override ./images/muselylogo.png"
+        >
+          Change Logo
+        </label>
+        <input type="file" id="logoUploadInput" accept="image/*" hidden />
+
+        <button
+          type="button"
+          id="toggleProfitBtn"
+          class="ms-btn ms-btn-secondary"
+        >
+          Hide Profit
+        </button>
+        <button
+          type="button"
+          id="resetQuoteBtn"
+          class="ms-btn ms-btn-secondary"
+        >
+          New Quote
+        </button>
+        <button type="button" id="downloadPdfBtn" class="ms-btn ms-btn-primary">
+          Download A4 PDF
+        </button>
+      </div>
+    </header>
+
+    <div class="ms-workspace">
+      <!-- LEFT: Interactive Quote Builder & Internal Profit Side (Hidden in A4 PDF) -->
+      <section class="ms-builder no-print" aria-label="Quote Builder">
+        <!-- Card 1: Client Information -->
+        <div class="ms-card">
+          <div class="ms-card-header">
+            <h2>1. Client &amp; Quote Details</h2>
+          </div>
+          <div class="ms-grid-2">
+            <div class="ms-field">
+              <label for="clientCompany">Client Company Name</label>
+              <input
+                type="text"
+                id="clientCompany"
+                placeholder="e.g. Crown Chicken &amp; Pizza"
+              />
+            </div>
+            <div class="ms-field">
+              <label for="clientContact">Point of Contact</label>
+              <input
+                type="text"
+                id="clientContact"
+                placeholder="e.g. Ali Zamin"
+              />
+            </div>
+            <div class="ms-field">
+              <label for="clientEmail">Email Address</label>
+              <input
+                type="email"
+                id="clientEmail"
+                placeholder="e.g. client@company.co.uk"
+              />
+            </div>
+            <div class="ms-field">
+              <label for="clientPhone">Phone Number</label>
+              <input
+                type="tel"
+                id="clientPhone"
+                placeholder="e.g. 07700 900077"
+              />
+            </div>
+            <div class="ms-field">
+              <label for="quoteRef">Quote Reference</label>
+              <input type="text" id="quoteRef" />
+            </div>
+            <div class="ms-field-row">
+              <div class="ms-field">
+                <label for="quoteDate">Quote Date</label>
+                <input type="date" id="quoteDate" />
+              </div>
+              <div class="ms-field">
+                <label for="validUntil">Valid Until</label>
+                <input type="date" id="validUntil" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Products & Pricing -->
+        <div class="ms-card">
+          <div class="ms-card-header">
+            <h2>2. Products &amp; Pricing</h2>
+            <button
+              type="button"
+              id="addItemBtn"
+              class="ms-btn ms-btn-small ms-btn-primary"
+            >
+              + Add Product
+            </button>
+          </div>
+
+          <div id="lineItemsContainer" class="ms-items-list">
+            <!-- Line items rendered dynamically by quote-calculator.js -->
+          </div>
+        </div>
+
+        <!-- Card 3: Optional Delivery Charge -->
+        <div class="ms-card ms-delivery-card">
+          <div class="ms-card-header ms-delivery-header">
+            <h2>3. Delivery Charge (Optional)</h2>
+            <label class="ms-switch-label" for="includeDeliveryToggle">
+              <input type="checkbox" id="includeDeliveryToggle" />
+              <span>Add to quote</span>
+            </label>
+          </div>
+
+          <div id="deliveryFieldsWrapper" class="ms-delivery-body" hidden>
+            <div class="ms-grid-2">
+              <div class="ms-field">
+                <label for="deliveryLabel">Delivery Type / Description</label>
+                <input
+                  type="text"
+                  id="deliveryLabel"
+                  list="deliverySuggestions"
+                  placeholder="e.g. Same Day Express Delivery"
+                />
+                <datalist id="deliverySuggestions">
+                  <option value="Same Day Express Delivery"></option>
+                  <option value="Next Day Express Delivery"></option>
+                  <option value="Large Format / Signage Delivery"></option>
+                  <option value="Timed Morning Courier (Before 12pm)"></option>
+                  <option value="Local Hand Delivery"></option>
+                </datalist>
+              </div>
+
+              <div class="ms-field">
+                <label for="deliveryCharge">Client Delivery Charge (£)</label>
+                <input
+                  type="number"
+                  id="deliveryCharge"
+                  min="0"
+                  step="0.01"
+                  value="0.00"
+                  placeholder="0.00"
+                />
+              </div>
+            </div>
+
+            <div class="ms-item-internal-strip">
+              <label for="deliveryCost">
+                Your Courier Cost (£):
+                <input
+                  type="number"
+                  id="deliveryCost"
+                  min="0"
+                  step="0.01"
+                  value="0.00"
+                />
+              </label>
+              <span id="deliveryProfitBadge">
+                Delivery Profit: <strong>£0.00</strong>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Internal Profit Summary (Your Side Only) -->
+        <div class="ms-card ms-profit-card" id="internalProfitPanel">
+          <div class="ms-card-header">
+            <h2>Your Profit Breakdown (Private — Never Exported)</h2>
+          </div>
+          <div class="ms-profit-metrics">
+            <div class="ms-metric">
+              <span class="ms-metric-label">Client Quote Total</span>
+              <strong class="ms-metric-value" id="profitTotalRevenue"
+                >£0.00</strong
+              >
+            </div>
+            <div class="ms-metric">
+              <span class="ms-metric-label">Total Cost</span>
+              <strong class="ms-metric-value" id="profitTotalCost"
+                >£0.00</strong
+              >
+            </div>
+            <div class="ms-metric ms-metric-highlight">
+              <span class="ms-metric-label">Estimated Profit</span>
+              <strong class="ms-metric-value" id="profitNetAmount"
+                >£0.00</strong
+              >
+            </div>
+            <div class="ms-metric">
+              <span class="ms-metric-label">Profit Margin</span>
+              <strong class="ms-metric-value" id="profitMarginPct">0.0%</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Quote Notes -->
+        <div class="ms-card">
+          <div class="ms-card-header">
+            <h2>4. Notes &amp; Turnaround</h2>
+          </div>
+          <div class="ms-field">
+            <label for="quoteNotes"
+              >Customer Notes (appears at bottom of A4 quote)</label
+            >
+            <textarea id="quoteNotes" rows="3">
+Turnaround: 3-5 Working Day upon print-ready artwork approval. Free UK mainland delivery included.</textarea
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: Live A4 Printable Quote Sheet (210mm x 297mm) -->
+      <section class="ms-preview-wrapper" aria-label="A4 Quote Preview">
+        <div class="ms-preview-label no-print">
+          A4 Client Quote Preview (210mm × 297mm)
+        </div>
+
+        <article class="ms-a4-sheet" id="a4QuoteSheet">
+          <!-- Quote Header: Logo & Company Legal Details -->
+          <div class="a4-header">
+            <div class="a4-brand">
+              <div id="a4LogoContainer" class="a4-logo-box">
+                <img src="./images/muselylogo.png" alt="Musely Studio Logo" />
+              </div>
+              <div class="a4-company-legal">
+                <strong>Musely Studio</strong><br />
+                A trading name of Master Enterprise Solutions LTD<br />
+                124 City Road, London, United Kingdom<br />
+                info@muselystudio.com &bull; muselystudio.com
+              </div>
+            </div>
+
+            <div class="a4-doc-meta">
+              <div class="a4-doc-title">QUOTATION</div>
+              <table class="a4-meta-table">
+                <tr>
+                  <th>Quote Ref:</th>
+                  <td id="docQuoteRef">MS-20261122-01</td>
+                </tr>
+                <tr>
+                  <th>Issue Date:</th>
+                  <td id="docQuoteDate">22 Nov 2026</td>
+                </tr>
+                <tr>
+                  <th>Valid Until:</th>
+                  <td id="docValidUntil">06 Dec 2026</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="a4-brand-bar"></div>
+
+          <!-- Client Block -->
+          <div class="a4-client-section">
+            <div class="a4-section-tag">PREPARED FOR</div>
+            <div class="a4-client-details" id="docClientBlock">
+              <div class="a4-client-primary" id="docClientCompany">
+                Valued Client
+              </div>
+              <div id="docClientContactRow" hidden>
+                Attn: <span id="docClientContact"></span>
+              </div>
+              <div id="docClientEmailRow" hidden>
+                Email: <span id="docClientEmail"></span>
+              </div>
+              <div id="docClientPhoneRow" hidden>
+                Tel: <span id="docClientPhone"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Line Items Table -->
+          <table class="a4-items-table">
+            <thead>
+              <tr>
+                <th class="col-item">Product &amp; Specification</th>
+                <th class="col-qty">Qty</th>
+                <th class="col-unit">Unit Price</th>
+                <th class="col-total">Total</th>
+              </tr>
+            </thead>
+            <tbody id="docItemsBody">
+              <!-- Populated live by quote-calculator.js -->
+            </tbody>
+          </table>
+
+          <!-- Grand Total Box -->
+          <div class="a4-totals-wrapper">
+            <div class="a4-totals-box">
+              <div class="a4-total-row a4-sub-row" id="docSubtotalRow" hidden>
+                <span>Items Subtotal</span>
+                <span id="docSubtotal">£0.00</span>
+              </div>
+              <div class="a4-total-row a4-sub-row" id="docDeliveryRow" hidden>
+                <span id="docDeliveryLabel">Delivery</span>
+                <span id="docDeliveryAmount">£0.00</span>
+              </div>
+              <div class="a4-total-row a4-grand-total">
+                <span>Quote Total (GBP)</span>
+                <strong id="docGrandTotal">£0.00</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Notes Section -->
+          <div class="a4-notes-section" id="docNotesWrapper">
+            <div class="a4-section-tag">NOTES &amp; TERMS</div>
+            <p id="docNotesText"></p>
+          </div>
+
+          <!-- A4 Legal Footer -->
+          <footer class="a4-footer">
+            <div>
+              <strong>Master Enterprise Solutions LTD</strong> trading as
+              <strong>Musely Studio</strong> &bull; Registered in England &amp;
+              Wales &bull; Registered Office: 124 City Road, London, United
+              Kingdom
+            </div>
+            <div>
+              Questions about this quote? Contact
+              <strong>info@muselystudio.com</strong> or visit
+              <strong>muselystudio.com</strong> or call
+              <strong>0750 7135 583</strong>
+            </div>
+          </footer>
+        </article>
+      </section>
+    </div>
+
+    <script src="./js/pricing-loader.js"></script>
+    <script src="./js/quote-calculator.js"></script>
+  </body>
+</html>

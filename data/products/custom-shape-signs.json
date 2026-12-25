@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "custom-shape-signs",
+    "name": "Custom Shape Cut Signs",
+    "specs": {
+      "size": "500mm x 500mm",
+      "stock": "3mm White Foam PVC",
+      "cut": "Bespoke Contour Cut",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "custom_foam_3mm_500_ss",
+        "name": "500×500mm 3mm White Foam PVC — Single Sided",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prices": {
+          "1": 75.99,
+          "2": 89.99,
+          "3": 102.99,
+          "4": 116.99,
+          "5": 131.99,
+          "6": 146.99
+        },
+        "costs": {
+          "1": 47.42,
+          "2": 55.68,
+          "3": 64.21,
+          "4": 73.04,
+          "5": 82.2,
+          "6": 91.66
+        }
+      }
+    ]
+  }
+]

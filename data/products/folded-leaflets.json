@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "folded-leaflets",
+    "name": "Folded Leaflets",
+    "specs": {
+      "size": "A5 (4pp Half Fold)",
+      "stock": "150gsm Silk",
+      "sides": "Double Sided",
+      "lamination": "No Lamination",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "a5_150_silk_ds_4pp_halffold",
+        "name": "A5 150gsm Silk — Double Sided, Half Fold (4pp)",
+        "quantities": [
+          25
+        ],
+        "prices": {
+          "25": 34.99
+        },
+        "costs": {
+          "25": 21.69
+        }
+      }
+    ]
+  }
+]

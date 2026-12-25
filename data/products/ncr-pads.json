@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "ncr-pads",
+    "name": "NCR Invoice & Receipt Pads",
+    "specs": {
+      "size": "A4",
+      "sheetsPerPad": "50 Sets per Pad (75gsm Carbonless + Writing Shield)",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "glued_a4_mono_2part",
+        "name": "A4 Glued Pad — 2-Part Mono (Top Edge Bound)",
+        "quantities": [
+          1,
+          2
+        ],
+        "prices": {
+          "1": 57.99,
+          "2": 63.99
+        },
+        "costs": {
+          "1": 35.82,
+          "2": 39.79
+        }
+      }
+    ]
+  }
+]

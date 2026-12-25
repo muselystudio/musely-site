@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "paper-bags",
+    "name": "Printed Kraft Paper Bags",
+    "specs": {
+      "size": "Small Flat Handle (230mm x 180mm x 90mm)",
+      "stock": "Brown Kraft",
+      "turnaround": "10 Working Days"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "kraft_small_flat_handle_ss",
+        "name": "Small Brown Kraft Bag — Single Sided",
+        "quantities": [
+          50,
+          100,
+          150,
+          200,
+          250,
+          300
+        ],
+        "prices": {
+          "50": 36.99,
+          "100": 72.99,
+          "150": 105.99,
+          "200": 140.99,
+          "250": 176.99,
+          "300": 211.99
+        },
+        "costs": {
+          "50": 22.73,
+          "100": 45.45,
+          "150": 68.18,
+          "200": 90.91,
+          "250": 113.64,
+          "300": 136.36
+        }
+      }
+    ]
+  }
+]

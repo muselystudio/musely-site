@@ -1,0 +1,746 @@
+/* === Musely Studio Private Quote Generator & A4 PDF Styles === */
+:root {
+  --ms-primary: #007bff;
+  --ms-primary-dark: #0062cc;
+  --ms-primary-soft: #ebf5ff;
+  --ms-secondary: #eeb405;
+  --ms-secondary-dark: #d49f04;
+  --ms-secondary-soft: #fef9e7;
+
+  --ms-bg: #f3f4f6;
+  --ms-surface: #ffffff;
+  --ms-border: #e5e7eb;
+  --ms-ink: #111827;
+  --ms-muted: #6b7280;
+
+  --ms-profit-bg: #ecfdf5;
+  --ms-profit-border: #a7f3d0;
+  --ms-profit-ink: #065f46;
+  --ms-radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body.ms-quote-page {
+  margin: 0;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  background: var(--ms-bg);
+  color: var(--ms-ink);
+  line-height: 1.45;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* === Top Bar === */
+.ms-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.5rem;
+  background: var(--ms-primary);
+  color: #ffffff;
+  border-bottom: 3px solid var(--ms-secondary);
+}
+
+.ms-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ms-topbar-left h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.ms-topbar-badge {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 0.22rem 0.55rem;
+  border-radius: 4px;
+  background: var(--ms-secondary);
+  color: #111827;
+}
+
+.ms-topbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* === Buttons === */
+.ms-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.ms-topbar .ms-btn-primary {
+  background: var(--ms-secondary);
+  color: #111827;
+}
+
+.ms-topbar .ms-btn-primary:hover {
+  background: var(--ms-secondary-dark);
+}
+
+.ms-topbar .ms-btn-secondary {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.32);
+}
+
+.ms-topbar .ms-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.ms-card .ms-btn-primary {
+  background: var(--ms-primary);
+  color: #ffffff;
+}
+
+.ms-card .ms-btn-primary:hover {
+  background: var(--ms-primary-dark);
+}
+
+.ms-btn-small {
+  font-size: 0.78rem;
+  padding: 0.38rem 0.75rem;
+}
+
+.ms-btn-danger {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.ms-btn-danger:hover {
+  background: #fecaca;
+}
+
+/* === Main Split Workspace === */
+.ms-workspace {
+  display: grid;
+  grid-template-columns: minmax(380px, 520px) 1fr;
+  gap: 1.5rem;
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 1120px) {
+  .ms-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* === Builder Cards === */
+.ms-builder {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ms-card {
+  background: var(--ms-surface);
+  border: 1px solid var(--ms-border);
+  border-top: 3px solid var(--ms-primary);
+  border-radius: var(--ms-radius);
+  padding: 1.15rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.ms-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--ms-border);
+}
+
+.ms-card-header h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ms-ink);
+}
+
+/* Optional Delivery Section */
+.ms-delivery-card .ms-delivery-header {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.ms-delivery-card.is-active .ms-delivery-header {
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--ms-border);
+}
+
+.ms-switch-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ms-primary);
+  cursor: pointer;
+  user-select: none;
+  padding: 0.25rem 0.55rem;
+  border-radius: 6px;
+  background: var(--ms-primary-soft);
+  border: 1px solid #cce3ff;
+}
+
+.ms-switch-label input[type='checkbox'] {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--ms-primary);
+  cursor: pointer;
+  margin: 0;
+}
+
+.ms-delivery-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ms-delivery-body[hidden] {
+  display: none;
+}
+
+.ms-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.ms-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+@media (max-width: 560px) {
+  .ms-grid-2,
+  .ms-field-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ms-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.ms-field label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.ms-field input,
+.ms-field select,
+.ms-field textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.86rem;
+  padding: 0.48rem 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--ms-ink);
+}
+
+.ms-field input:focus,
+.ms-field select:focus,
+.ms-field textarea:focus {
+  outline: none;
+  border-color: var(--ms-primary);
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.16);
+}
+
+/* === Line Item Cards === */
+.ms-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.ms-item-box {
+  border: 1px solid var(--ms-border);
+  border-left: 3px solid var(--ms-secondary);
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ms-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ms-item-number {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ms-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ms-item-pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.ms-item-internal-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0.65rem;
+  background: var(--ms-profit-bg);
+  border: 1px solid var(--ms-profit-border);
+  border-radius: 6px;
+  font-size: 0.78rem;
+  color: var(--ms-profit-ink);
+}
+
+.ms-item-internal-strip label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.ms-item-internal-strip input {
+  width: 78px;
+  font-size: 0.78rem;
+  padding: 0.22rem 0.4rem;
+  border: 1px solid #6ee7b7;
+  border-radius: 4px;
+  background: #ffffff;
+  color: var(--ms-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* === Internal Profit Card === */
+.ms-profit-card {
+  background: var(--ms-profit-bg);
+  border-color: var(--ms-profit-border);
+  border-top: 3px solid #059669;
+}
+
+.ms-profit-card .ms-card-header {
+  border-bottom-color: var(--ms-profit-border);
+}
+
+.ms-profit-card h2 {
+  color: var(--ms-profit-ink);
+}
+
+.ms-profit-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+
+@media (max-width: 560px) {
+  .ms-profit-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.ms-metric {
+  background: #ffffff;
+  border: 1px solid var(--ms-profit-border);
+  border-radius: 7px;
+  padding: 0.55rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.ms-metric-highlight {
+  background: #065f46;
+  border-color: #065f46;
+  color: #ffffff;
+}
+
+.ms-metric-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.ms-metric-value {
+  font-size: 0.98rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.profit-hidden .ms-profit-card,
+.profit-hidden .ms-item-internal-strip {
+  display: none !important;
+}
+
+/* === A4 Preview Container & Paper Sheet (210mm x 297mm) === */
+.ms-preview-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ms-preview-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ms-muted);
+  margin-bottom: 0.65rem;
+}
+
+.ms-a4-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  background: #ffffff;
+  color: #111827;
+  padding: 15mm 16mm;
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.12);
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (max-width: 840px) {
+  .ms-a4-sheet {
+    width: 100%;
+    min-height: auto;
+    padding: 1.25rem;
+  }
+}
+
+.a4-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.a4-logo-box img {
+  max-height: 58px;
+  max-width: 220px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.a4-company-legal {
+  margin-top: 0.65rem;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+.a4-company-legal strong {
+  color: #111827;
+  font-size: 0.85rem;
+}
+
+.a4-doc-meta {
+  text-align: right;
+}
+
+.a4-doc-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--ms-primary);
+  margin-bottom: 0.5rem;
+}
+
+.a4-meta-table {
+  margin-left: auto;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.a4-meta-table th {
+  text-align: right;
+  font-weight: 600;
+  color: #6b7280;
+  padding: 0.18rem 0.65rem 0.18rem 0;
+}
+
+.a4-meta-table td {
+  text-align: right;
+  font-weight: 600;
+  color: #111827;
+  padding: 0.18rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dual-color brand bar (#007BFF + #EEB405) */
+.a4-brand-bar {
+  height: 4px;
+  width: 100%;
+  margin: 1rem 0 1.15rem;
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--ms-primary) 0%,
+    var(--ms-primary) 72%,
+    var(--ms-secondary) 72%,
+    var(--ms-secondary) 100%
+  );
+}
+
+.a4-section-tag {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--ms-primary);
+  margin-bottom: 0.3rem;
+}
+
+.a4-client-section {
+  background: var(--ms-primary-soft);
+  border: 1px solid #cce3ff;
+  border-left: 4px solid var(--ms-primary);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.a4-client-primary {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.2rem;
+}
+
+.a4-client-details {
+  font-size: 0.83rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* === A4 Table === */
+.a4-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+  font-size: 0.84rem;
+}
+
+.a4-items-table thead th {
+  background: var(--ms-primary);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.62rem 0.75rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  border-bottom: 3px solid var(--ms-secondary);
+}
+
+.a4-items-table thead th.col-qty,
+.a4-items-table thead th.col-unit,
+.a4-items-table thead th.col-total {
+  text-align: right;
+}
+
+.a4-items-table tbody td {
+  padding: 0.7rem 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+.a4-item-title {
+  font-weight: 700;
+  color: #111827;
+}
+
+.a4-item-spec {
+  font-size: 0.78rem;
+  color: #4b5563;
+  margin-top: 0.15rem;
+}
+
+.a4-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* === Totals === */
+.a4-totals-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+  margin-bottom: 1.4rem;
+}
+
+.a4-totals-box {
+  min-width: 280px;
+  max-width: 360px;
+  background: var(--ms-secondary-soft);
+  border: 1px solid #f7df8b;
+  border-top: 3px solid var(--ms-secondary);
+  border-radius: 6px;
+  padding: 0.65rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.a4-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.a4-total-row[hidden] {
+  display: none;
+}
+
+.a4-sub-row {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #374151;
+  font-variant-numeric: tabular-nums;
+}
+
+.a4-sub-row + .a4-grand-total {
+  margin-top: 0.2rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid #f3d266;
+}
+
+.a4-grand-total strong {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ms-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* === Notes === */
+.a4-notes-section {
+  background: #f9fafb;
+  border-left: 3px solid var(--ms-secondary);
+  padding: 0.7rem 0.9rem;
+  margin-bottom: auto;
+}
+
+.a4-notes-section p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #374151;
+  white-space: pre-line;
+}
+
+/* === Footer === */
+.a4-footer {
+  margin-top: 1.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #d1d5db;
+  font-size: 0.72rem;
+  color: #6b7280;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.a4-footer strong {
+  color: #111827;
+}
+
+/* === A4 PRINT / PDF EXPORT RULES === */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body.ms-quote-page {
+    width: 210mm !important;
+    height: 297mm !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print,
+  .ms-topbar,
+  .ms-builder,
+  .ms-preview-label,
+  #internalProfitPanel,
+  .ms-item-internal-strip {
+    display: none !important;
+  }
+
+  .ms-workspace {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+
+  .ms-preview-wrapper {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .ms-a4-sheet {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 14mm 16mm !important;
+    margin: 0 !important;
+  }
+}

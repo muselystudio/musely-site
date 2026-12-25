@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "flyers",
+    "name": "Flyers & Leaflets",
+    "specs": {
+      "size": "A5",
+      "stock": "150gsm Silk",
+      "sides": "Single Sided",
+      "lamination": "No Lamination",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "a5_150_silk_ss_nolam",
+        "name": "A5 150gsm Silk — Single Sided (No Lamination)",
+        "quantities": [
+          25
+        ],
+        "prices": {
+          "25": 25.99
+        },
+        "costs": {
+          "25": 15.77
+        }
+      }
+    ]
+  }
+]

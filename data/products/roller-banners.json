@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "roller-banners",
+    "name": "Roller Banners",
+    "specs": {
+      "turnaround": "1 Working Day",
+      "hardware": "Cassette / Frame Included"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "desktop_a4_330_pvc",
+        "name": "Desktop Roller Banner — A4 (330gsm Banner PVC)",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prices": {
+          "1": 42.99,
+          "2": 83.99,
+          "3": 124.99,
+          "4": 165.99,
+          "5": 205.99,
+          "6": 245.99
+        },
+        "costs": {
+          "1": 26.27,
+          "2": 52.27,
+          "3": 78.0,
+          "4": 103.5,
+          "5": 128.74,
+          "6": 153.7
+        }
+      },
+      {
+        "id": "standard_800_330_pvc",
+        "name": "Standard Roller Banner — 2000×800mm (330gsm Banner PVC)",
+        "quantities": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "prices": {
+          "1": 61.99,
+          "2": 122.99,
+          "3": 184.99,
+          "4": 244.99
+        },
+        "costs": {
+          "1": 38.47,
+          "2": 76.81,
+          "3": 115.02,
+          "4": 153.08
+        }
+      },
+      {
+        "id": "wide_1200_330_pvc",
+        "name": "Wide Roller Banner — 2000×1200mm (330gsm Banner PVC)",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prices": {
+          "1": 129.99,
+          "2": 256.99,
+          "3": 380.99,
+          "4": 502.99,
+          "5": 594.99
+        },
+        "costs": {
+          "1": 80.93,
+          "2": 160.22,
+          "3": 237.94,
+          "4": 314.08,
+          "5": 371.45
+        }
+      },
+      {
+        "id": "premium_800_330_pvc",
+        "name": "Premium Roller Banner — 2000×800mm (Premium Cassette)",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prices": {
+          "1": 146.99,
+          "2": 291.99,
+          "3": 435.99,
+          "4": 578.99,
+          "5": 719.99,
+          "6": 859.99
+        },
+        "costs": {
+          "1": 91.54,
+          "2": 182.29,
+          "3": 272.24,
+          "4": 361.43,
+          "5": 449.83,
+          "6": 537.48
+        }
+      },
+      {
+        "id": "double_sided_800_330_pvc",
+        "name": "Double-Sided Roller Banner — 2000×800mm (Twin Cassette)",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prices": {
+          "1": 188.99,
+          "2": 374.99,
+          "3": 559.99,
+          "4": 741.99,
+          "5": 922.99,
+          "6": 1101.99
+        },
+        "costs": {
+          "1": 117.65,
+          "2": 234.12,
+          "3": 349.43,
+          "4": 463.62,
+          "5": 576.65,
+          "6": 688.54
+        }
+      },
+      {
+        "id": "stretch_fabric_800_ds",
+        "name": "Stretch Fabric Tube Banner — 800×2280mm (Double Sided)",
+        "quantities": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "prices": {
+          "1": 233.99,
+          "2": 466.99,
+          "3": 699.99,
+          "4": 933.99
+        },
+        "costs": {
+          "1": 145.8,
+          "2": 291.61,
+          "3": 437.41,
+          "4": 583.22
+        }
+      }
+    ]
+  }
+]

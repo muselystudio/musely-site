@@ -1,0 +1,171 @@
+[
+  {
+    "slug": "calendars-diaries",
+    "name": "Branded Calendars, Diaries & Planners",
+    "specs": {
+      "turnaround": "1-4 Working Days"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "wall_planner_flat_a2_3_4d",
+        "name": "A2 Flat Wall Planner — 150gsm Silk (3-4 Working Days)",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10
+        ],
+        "prices": {
+          "1": 21.99,
+          "2": 24.99,
+          "3": 27.99,
+          "4": 30.99,
+          "5": 32.99,
+          "10": 41.99
+        },
+        "costs": {
+          "1": 13.14,
+          "2": 15.31,
+          "3": 17.27,
+          "4": 19.01,
+          "5": 20.53,
+          "10": 26.17
+        }
+      },
+      {
+        "id": "wall_planner_folded_a5_3_4d",
+        "name": "A5 Folded Wall Planner — 150gsm Silk (3-4 Working Days)",
+        "quantities": [
+          25,
+          50,
+          100,
+          250,
+          500
+        ],
+        "prices": {
+          "25": 69.99,
+          "50": 79.99,
+          "100": 113.99,
+          "250": 207.99,
+          "500": 339.99
+        },
+        "costs": {
+          "25": 43.16,
+          "50": 49.4,
+          "100": 71.22,
+          "250": 133.69,
+          "500": 219.14
+        }
+      },
+      {
+        "id": "diaries_wiro_a5_3_4d",
+        "name": "A5 Wiro Bound Diary — 120gsm Uncoated + 350gsm Matt Cover (3-4 Working Days)",
+        "quantities": [
+          10,
+          25,
+          50,
+          100,
+          150
+        ],
+        "prices": {
+          "10": 71.99,
+          "25": 112.99,
+          "50": 186.99,
+          "100": 341.99,
+          "150": 482.99
+        },
+        "costs": {
+          "10": 44.81,
+          "25": 70.03,
+          "50": 116.53,
+          "100": 213.44,
+          "150": 311.15
+        }
+      },
+      {
+        "id": "wall_calendars_a5_1d",
+        "name": "A5 Wiro Wall Calendar — 13pp 250gsm Silk + Hanger (1 Working Day)",
+        "quantities": [
+          10,
+          25,
+          50,
+          100,
+          150,
+          200
+        ],
+        "prices": {
+          "10": 81.99,
+          "25": 155.99,
+          "50": 217.99,
+          "100": 330.99,
+          "150": 452.99,
+          "200": 590.99
+        },
+        "costs": {
+          "10": 51.02,
+          "25": 97.33,
+          "50": 135.62,
+          "100": 206.62,
+          "150": 292.14,
+          "200": 380.7
+        }
+      },
+      {
+        "id": "desk_calendars_dl_1d",
+        "name": "DL Wiro Desk Calendar — 13pp 150gsm Silk + Strut (1 Working Day)",
+        "quantities": [
+          10,
+          25,
+          50,
+          100,
+          150,
+          200
+        ],
+        "prices": {
+          "10": 85.99,
+          "25": 142.99,
+          "50": 219.99,
+          "100": 344.99,
+          "150": 436.99,
+          "200": 567.99
+        },
+        "costs": {
+          "10": 53.32,
+          "25": 88.86,
+          "50": 137.41,
+          "100": 215.42,
+          "150": 281.38,
+          "200": 366.1
+        }
+      },
+      {
+        "id": "drilled_calendars_a5_3_4d",
+        "name": "A5 Drilled Hole Calendar — 28pp Saddle Stitched 120gsm Uncoated (3-4 Working Days)",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          250
+        ],
+        "prices": {
+          "25": 135.99,
+          "50": 164.99,
+          "100": 211.99,
+          "200": 293.99,
+          "250": 341.99
+        },
+        "costs": {
+          "25": 84.48,
+          "50": 102.76,
+          "100": 132.16,
+          "200": 189.23,
+          "250": 220.4
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "postcards-greeting-cards",
+    "name": "Postcards & Greeting Cards",
+    "specs": {
+      "stock": "350gsm Silk",
+      "sides": "Single Sided",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "postcards_a6_350_ss",
+        "name": "A6 Postcards — 350gsm Silk (Single Sided)",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          250,
+          300
+        ],
+        "prices": {
+          "25": 33.99,
+          "50": 36.99,
+          "100": 40.99,
+          "200": 44.99,
+          "250": 47.99,
+          "300": 49.99
+        },
+        "costs": {
+          "25": 20.87,
+          "50": 22.8,
+          "100": 25.0,
+          "200": 28.74,
+          "250": 30.6,
+          "300": 31.99
+        }
+      },
+      {
+        "id": "greeting_cards_dl_4pp_env",
+        "name": "DL Greeting Cards — 4pp Folded + 100gsm Envelopes",
+        "quantities": [
+          25,
+          50,
+          100,
+          150
+        ],
+        "prices": {
+          "25": 45.99,
+          "50": 49.99,
+          "100": 63.99,
+          "150": 70.99
+        },
+        "costs": {
+          "25": 28.45,
+          "50": 31.2,
+          "100": 39.72,
+          "150": 45.4
+        }
+      },
+      {
+        "id": "greeting_cards_148_4pp_env",
+        "name": "148×148mm Square Greeting Cards — 4pp Folded + 100gsm Envelopes",
+        "quantities": [
+          25,
+          50,
+          100,
+          150
+        ],
+        "prices": {
+          "25": 45.99,
+          "50": 50.99,
+          "100": 65.99,
+          "150": 73.99
+        },
+        "costs": {
+          "25": 28.74,
+          "50": 31.79,
+          "100": 40.9,
+          "150": 47.17
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "magnetic-signs",
+    "name": "Magnetic Vehicle & Wall Signs",
+    "specs": {
+      "size": "A4",
+      "stock": "0.85mm Gloss White Magnetic Vinyl",
+      "corners": "Square Corners",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "magnetic_0_85mm_a4_ss",
+        "name": "A4 0.85mm Gloss White Magnetic Vinyl — Single Sided",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prices": {
+          "1": 41.99,
+          "2": 45.99,
+          "3": 50.99,
+          "4": 55.99,
+          "5": 60.99,
+          "6": 65.99
+        },
+        "costs": {
+          "1": 25.64,
+          "2": 28.72,
+          "3": 31.83,
+          "4": 34.93,
+          "5": 38.01,
+          "6": 41.12
+        }
+      }
+    ]
+  }
+]

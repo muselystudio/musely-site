@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "custom-hoodies",
+    "name": "Custom Printed Hoodies",
+    "priceType": "custom_quote",
+    "specs": {
+      "garment": "Pullover & Full-Zip Heavyweight Hoodies",
+      "branding": "DTF Print, Screen Print or Embroidered Crest",
+      "turnaround": "3–5 Working Days",
+      "pricing": "Custom Quote based on garment style, print positions & quantity"
+    },
+    "currency": "GBP",
+    "options": []
+  }
+]

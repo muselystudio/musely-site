@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "correspondence-cards",
+    "name": "Correspondence Cards",
+    "specs": {
+      "size": "A6",
+      "stock": "350gsm Silk",
+      "sides": "Single Sided",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "silk_350_ss_no_env",
+        "name": "A6 350gsm Silk — Single Sided (Cards Only)",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          250,
+          300
+        ],
+        "prices": {
+          "25": 33.99,
+          "50": 36.99,
+          "100": 40.99,
+          "200": 44.99,
+          "250": 47.99,
+          "300": 49.99
+        },
+        "costs": {
+          "25": 20.87,
+          "50": 22.8,
+          "100": 25.0,
+          "200": 28.74,
+          "250": 30.6,
+          "300": 31.99
+        }
+      }
+    ]
+  }
+]

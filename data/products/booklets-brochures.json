@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "booklets-brochures",
+    "name": "Booklets & Brochures",
+    "priceType": "custom_quote",
+    "specs": {
+      "sizes": "A5, A4 or Square",
+      "binding": "Saddle-Stitched, Perfect Bound or Wiro Bound",
+      "turnaround": "2–4 Working Days",
+      "pricing": "Custom Quote based on page count & cover stock"
+    },
+    "currency": "GBP",
+    "options": []
+  }
+]
