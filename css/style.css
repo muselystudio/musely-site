@@ -526,53 +526,17 @@ body {
   flex-shrink: 0;
 }
 
-.v3-logo-mark {
-  position: relative;
-  width: 34px;
-  height: 34px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #141414;
-  border-radius: 4px;
-  background: #ffffff;
-}
-.v3-logo-mark .dot-m {
-  position: absolute;
-  top: -3px;
-  right: -3px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #ec008c;
-}
-.v3-logo-mark .dot-c {
-  position: absolute;
-  bottom: -3px;
-  left: -3px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #00aeef;
+.v3-logo-img {
+  height: 46px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
 
-.v3-logo-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1;
-}
-.v3-logo-text strong {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.08rem;
-  letter-spacing: -0.02em;
-}
-.v3-logo-text span {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.56rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: rgba(20, 20, 20, 0.6);
-  margin-top: 2px;
+@media (min-width: 768px) {
+  .v3-logo-img {
+    height: 54px;
+  }
 }
 
 /* Desktop nav hidden by default (mobile-first) */
