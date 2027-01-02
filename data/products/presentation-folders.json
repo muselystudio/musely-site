@@ -1,0 +1,89 @@
+[
+  {
+    "slug": "presentation-folders",
+    "name": "Presentation Folders",
+    "specs": {
+      "stock": "350gsm Silk",
+      "sides": "Single Sided",
+      "features": "Die-Cut with Business Card Slot"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "interlocking_a5_7mm_3_4d",
+        "name": "Oversized A5 Interlocking (7mm Capacity) — 3-4 Working Days",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          300
+        ],
+        "prices": {
+          "25": 112.99,
+          "50": 126.99,
+          "100": 154.99,
+          "200": 196.99,
+          "300": 243.99
+        },
+        "costs": {
+          "25": 70.21,
+          "50": 78.98,
+          "100": 96.52,
+          "200": 126.89,
+          "300": 157.25
+        }
+      },
+      {
+        "id": "glued_a4_3_4d",
+        "name": "Oversized A4 Glued (Pre-Assembled) — 3-4 Working Days",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          300
+        ],
+        "prices": {
+          "25": 136.99,
+          "50": 149.99,
+          "100": 175.99,
+          "200": 242.99,
+          "300": 313.99
+        },
+        "costs": {
+          "25": 85.45,
+          "50": 93.64,
+          "100": 109.99,
+          "200": 156.23,
+          "300": 202.46
+        }
+      },
+      {
+        "id": "glued_a4_1d",
+        "name": "Oversized A4 Glued (Pre-Assembled) — 1 Working Day Express",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          300
+        ],
+        "prices": {
+          "25": 184.99,
+          "50": 202.99,
+          "100": 237.99,
+          "200": 326.99,
+          "300": 423.99
+        },
+        "costs": {
+          "25": 115.22,
+          "50": 126.25,
+          "100": 148.3,
+          "200": 210.64,
+          "300": 272.98
+        }
+      }
+    ]
+  }
+]

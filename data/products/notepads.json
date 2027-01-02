@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "notepads",
+    "name": "Branded Notepads & Desk Pads",
+    "specs": {
+      "stock": "90gsm Uncoated",
+      "binding": "Portrait — Top Edge Glued (25 Pages per Pad)",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "notepads_dl_25pp",
+        "name": "DL Notepads — 25 Pages (90gsm Uncoated)",
+        "quantities": [
+          10,
+          25,
+          50,
+          100,
+          200
+        ],
+        "prices": {
+          "10": 74.99,
+          "25": 92.99,
+          "50": 111.99,
+          "100": 186.99,
+          "200": 303.99
+        },
+        "costs": {
+          "10": 46.58,
+          "25": 57.7,
+          "50": 69.55,
+          "100": 116.44,
+          "200": 196.0
+        }
+      },
+      {
+        "id": "desk_pads_a3_25pp",
+        "name": "A3 Desk Pads — 25 Pages (90gsm Uncoated)",
+        "quantities": [
+          10,
+          25,
+          50,
+          100,
+          200,
+          250
+        ],
+        "prices": {
+          "10": 169.99,
+          "25": 231.99,
+          "50": 362.99,
+          "100": 542.99,
+          "200": 918.99,
+          "250": 1016.99
+        },
+        "costs": {
+          "10": 106.12,
+          "25": 144.67,
+          "50": 226.66,
+          "100": 339.1,
+          "200": 592.54,
+          "250": 655.52
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "wrapping-paper",
+    "name": "Custom Printed Wrapping Paper",
+    "specs": {
+      "stock": "115gsm Silk",
+      "sides": "Single Sided"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "flat_a2_115_silk_1d",
+        "name": "A2 Flat Wrapping Paper — 115gsm Silk (1 Working Day)",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          250,
+          300
+        ],
+        "prices": {
+          "25": 61.99,
+          "50": 66.99,
+          "100": 77.99,
+          "200": 97.99,
+          "250": 108.99,
+          "300": 122.99
+        },
+        "costs": {
+          "25": 38.52,
+          "50": 41.77,
+          "100": 48.71,
+          "200": 62.81,
+          "250": 69.68,
+          "300": 79.14
+        }
+      },
+      {
+        "id": "folded_a5_115_silk_3_4d",
+        "name": "A5 Folded Wrapping Paper — 115gsm Silk (3-4 Working Days)",
+        "quantities": [
+          250,
+          300,
+          400,
+          500,
+          1000,
+          2000
+        ],
+        "prices": {
+          "250": 194.99,
+          "300": 210.99,
+          "400": 263.99,
+          "500": 317.99,
+          "1000": 440.99,
+          "2000": 875.99
+        },
+        "costs": {
+          "250": 125.77,
+          "300": 136.01,
+          "400": 170.02,
+          "500": 204.62,
+          "1000": 303.72,
+          "2000": 603.83
+        }
+      }
+    ]
+  }
+]

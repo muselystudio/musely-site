@@ -1,0 +1,45 @@
+media:
+  input: images/blog
+  output: /images/blog
+
+content:
+  - name: posts
+    label: Blog Posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, category, date, image]
+    fields:
+      - name: layout
+        label: Layout
+        type: string
+        hidden: true
+        default: post
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Publish Date
+        type: date
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          values:
+            - Artwork & Setup
+            - Print & Banners
+            - Apparel & Embroidery
+            - Small Business
+        required: true
+      - name: image
+        label: Cover Image
+        type: image
+      - name: excerpt
+        label: Short Excerpt (shown on blog list & Google)
+        type: text
+      - name: body
+        label: Article Content
+        type: rich-text

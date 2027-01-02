@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "custom-tshirts",
+    "name": "Custom Printed T-Shirts",
+    "priceType": "custom_quote",
+    "specs": {
+      "garment": "Standard or Heavyweight 100% Cotton Tees",
+      "branding": "Full-Colour DTF, Screen Print or CAD-Cut Vinyl",
+      "turnaround": "3–5 Working Days",
+      "pricing": "Custom Quote based on garment weight, print positions & quantity"
+    },
+    "currency": "GBP",
+    "options": []
+  }
+]

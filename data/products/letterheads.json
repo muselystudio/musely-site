@@ -1,0 +1,40 @@
+[
+  {
+    "slug": "letterheads",
+    "name": "Letterheads",
+    "specs": {
+      "size": "A4",
+      "stock": "120gsm Uncoated",
+      "sides": "Single Sided",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "uncoated_120_ss",
+        "name": "120gsm Uncoated — Single Sided",
+        "quantities": [
+          100,
+          200,
+          250,
+          500,
+          1000
+        ],
+        "prices": {
+          "100": 48.99,
+          "200": 53.99,
+          "250": 55.99,
+          "500": 69.99,
+          "1000": 97.99
+        },
+        "costs": {
+          "100": 30.6,
+          "200": 34.5,
+          "250": 35.69,
+          "500": 44.63,
+          "1000": 67.55
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "led-fabric-lightboxes",
+    "name": "LED Fabric Lightboxes",
+    "specs": {
+      "size": "850mm Width",
+      "stock": "190gsm Soft Backlit Textile",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "lightbox_850_frame_graphic_ss",
+        "name": "850mm LED Fabric Lightbox (Frame & Graphic) — Single Sided",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prices": {
+          "1": 441.99,
+          "2": 883.99,
+          "3": 1324.99,
+          "4": 1766.99,
+          "5": 2207.99
+        },
+        "costs": {
+          "1": 275.99,
+          "2": 551.99,
+          "3": 827.98,
+          "4": 1103.98,
+          "5": 1379.96
+        }
+      }
+    ]
+  }
+]

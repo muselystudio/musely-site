@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "gift-tags",
+    "name": "Branded Swing & Gift Tags",
+    "specs": {
+      "size": "Parcel Tag — Angled Top Corners",
+      "stock": "350gsm Silk",
+      "attachment": "String Included",
+      "turnaround": "3-4 Working Days"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "parcel_tag_350_ss_string",
+        "name": "Parcel Tag 350gsm Silk — Single Sided + String",
+        "quantities": [
+          25,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "prices": {
+          "25": 31.99,
+          "50": 37.99,
+          "100": 41.99,
+          "250": 43.99,
+          "500": 55.99,
+          "1000": 58.99
+        },
+        "costs": {
+          "25": 19.62,
+          "50": 23.38,
+          "100": 25.88,
+          "250": 28.36,
+          "500": 35.92,
+          "1000": 40.34
+        }
+      }
+    ]
+  }
+]

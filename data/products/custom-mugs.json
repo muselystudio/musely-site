@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "custom-mugs",
+    "name": "Printed Branded Mugs",
+    "specs": {
+      "mugType": "11oz White Ceramic Durham Mug",
+      "printMethod": "Full Colour Sublimation (Dishwasher & Microwave Safe)",
+      "printArea": "Front & Back Only"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "durham_11oz_fb_3_4d",
+        "name": "11oz White Durham Mug — Front & Back (3-4 Working Days)",
+        "quantities": [
+          1,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "prices": {
+          "1": 10.99,
+          "5": 32.99,
+          "10": 62.99,
+          "15": 93.99,
+          "20": 124.99,
+          "25": 155.99
+        },
+        "costs": {
+          "1": 6.53,
+          "5": 20.5,
+          "10": 38.96,
+          "15": 58.45,
+          "20": 77.94,
+          "25": 97.42
+        }
+      },
+      {
+        "id": "durham_11oz_fb_1d",
+        "name": "11oz White Durham Mug — Front & Back (1 Working Day)",
+        "quantities": [
+          1,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "prices": {
+          "1": 11.99,
+          "5": 36.99,
+          "10": 68.99,
+          "15": 102.99,
+          "20": 137.99,
+          "25": 171.99
+        },
+        "costs": {
+          "1": 7.02,
+          "5": 22.55,
+          "10": 42.86,
+          "15": 64.3,
+          "20": 85.74,
+          "25": 107.16
+        }
+      },
+      {
+        "id": "durham_11oz_fb_sameday",
+        "name": "11oz White Durham Mug — Front & Back (Same Day Express)",
+        "quantities": [
+          1,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "prices": {
+          "1": 13.99,
+          "5": 44.99,
+          "10": 84.99,
+          "15": 126.99,
+          "20": 168.99,
+          "25": 210.99
+        },
+        "costs": {
+          "1": 8.27,
+          "5": 27.67,
+          "10": 52.61,
+          "15": 78.91,
+          "20": 105.23,
+          "25": 131.52
+        }
+      }
+    ]
+  }
+]

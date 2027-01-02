@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "bookmarks",
+    "name": "Custom Bookmarks",
+    "specs": {
+      "size": "52mm x 148mm",
+      "stock": "350gsm Silk",
+      "sides": "Single Sided",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "silk_350_ss",
+        "name": "350gsm Silk — Single Sided",
+        "quantities": [
+          25,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "prices": {
+          "25": 32.99,
+          "50": 35.99,
+          "100": 37.99,
+          "250": 40.99,
+          "500": 45.99,
+          "1000": 50.99
+        },
+        "costs": {
+          "25": 20.46,
+          "50": 21.9,
+          "100": 23.16,
+          "250": 26.39,
+          "500": 29.44,
+          "1000": 34.78
+        }
+      }
+    ]
+  }
+]

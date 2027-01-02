@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "table-talkers",
+    "name": "Triangular Table Talkers",
+    "specs": {
+      "size": "DL",
+      "stock": "350gsm Silk",
+      "finishing": "Taped Edge",
+      "turnaround": "3-4 Working Days"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "talker_dl_350_ss",
+        "name": "DL 350gsm Silk — Single Sided (Taped Edge)",
+        "quantities": [
+          25,
+          50,
+          100,
+          200,
+          250,
+          300
+        ],
+        "prices": {
+          "25": 69.99,
+          "50": 73.99,
+          "100": 75.99,
+          "200": 84.99,
+          "250": 90.99,
+          "300": 96.99
+        },
+        "costs": {
+          "25": 43.16,
+          "50": 45.8,
+          "100": 47.11,
+          "200": 54.58,
+          "250": 58.26,
+          "300": 62.03
+        }
+      }
+    ]
+  }
+]

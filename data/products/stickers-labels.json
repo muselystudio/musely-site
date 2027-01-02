@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "stickers-labels",
+    "name": "Stickers & Product Labels",
+    "specs": {
+      "shape": "Circle or Oval",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "decal_vinyl_60mm_gloss",
+        "name": "Individual Vinyl Decals — 60×60mm (Gloss White Polyprop + Gloss Lam)",
+        "quantities": [
+          25,
+          50,
+          100,
+          250,
+          500
+        ],
+        "prices": {
+          "25": 17.99,
+          "50": 19.99,
+          "100": 21.99,
+          "250": 42.99,
+          "500": 58.99
+        },
+        "costs": {
+          "25": 10.85,
+          "50": 10.86,
+          "100": 10.88,
+          "250": 27.19,
+          "500": 37.94
+        }
+      },
+      {
+        "id": "sheet_stickers_51mm_gloss",
+        "name": "Stickers on Sheets — 51×51mm (Gloss Paper)",
+        "quantities": [
+          25
+        ],
+        "prices": {
+          "25": 23.99
+        },
+        "costs": {
+          "25": 14.5
+        }
+      }
+    ]
+  }
+]

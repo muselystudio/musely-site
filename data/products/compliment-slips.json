@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "compliment-slips",
+    "name": "Compliment Slips",
+    "specs": {
+      "size": "DL",
+      "stock": "90gsm Uncoated",
+      "sides": "Single Sided",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "uncoated_90_ss",
+        "name": "90gsm Uncoated — Single Sided",
+        "quantities": [
+          100,
+          200,
+          250,
+          300,
+          400,
+          500
+        ],
+        "prices": {
+          "100": 34.99,
+          "200": 36.99,
+          "250": 38.99,
+          "300": 40.99,
+          "400": 42.99,
+          "500": 44.99
+        },
+        "costs": {
+          "100": 21.44,
+          "200": 23.18,
+          "250": 23.92,
+          "300": 24.32,
+          "400": 25.39,
+          "500": 25.97
+        }
+      }
+    ]
+  }
+]

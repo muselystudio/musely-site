@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "strut-cards",
+    "name": "Countertop Strut Cards",
+    "specs": {
+      "size": "A5",
+      "stock": "450gsm Silk",
+      "finishing": "Mounted & Affixed Strut",
+      "turnaround": "3-4 Working Days"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "strut_a5_450_ss",
+        "name": "A5 450gsm Silk — Mounted & Affixed Strut",
+        "quantities": [
+          10,
+          25,
+          50,
+          100,
+          150,
+          200
+        ],
+        "prices": {
+          "10": 60.99,
+          "25": 70.99,
+          "50": 86.99,
+          "100": 124.99,
+          "150": 156.99,
+          "200": 195.99
+        },
+        "costs": {
+          "10": 37.82,
+          "25": 43.84,
+          "50": 54.27,
+          "100": 77.77,
+          "150": 101.28,
+          "200": 125.99
+        }
+      }
+    ]
+  }
+]

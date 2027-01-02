@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en-GB" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ page.title }} | Musely Studio</title>
+    <meta
+      name="description"
+      content="{{ page.excerpt | default: site.description | strip_html | escape }}"
+    />
+
+    <link rel="icon" type="image/png" href="/images/fav.png" />
+    <link rel="apple-touch-icon" href="/images/fav.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              paper: '#F9F8F6',
+              ink: '#141414',
+              cyan: '#00AEEF',
+              magenta: '#EC008C',
+              yellow: '#FFD500',
+            },
+            fontFamily: {
+              display: ['"Space Grotesk"', 'sans-serif'],
+              sans: ['"Inter"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .post-content h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: #141414;
+        margin: 2.25rem 0 0.75rem;
+        letter-spacing: -0.02em;
+      }
+      .post-content h3 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #141414;
+        margin: 1.75rem 0 0.5rem;
+      }
+      .post-content p,
+      .post-content ul,
+      .post-content ol {
+        margin: 0 0 1.25rem;
+      }
+      .post-content ul {
+        list-style: disc;
+        padding-left: 1.5rem;
+      }
+      .post-content ol {
+        list-style: decimal;
+        padding-left: 1.5rem;
+      }
+      .post-content li {
+        margin-bottom: 0.45rem;
+      }
+      .post-content a {
+        color: #00aeef;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .post-content img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 0.75rem;
+        border: 1px solid rgba(20, 20, 20, 0.15);
+        margin: 1.5rem 0;
+      }
+      .post-content blockquote {
+        border-left: 3px solid #ec008c;
+        padding-left: 1rem;
+        color: rgba(20, 20, 20, 0.75);
+        margin: 1.5rem 0;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans antialiased bg-paper text-ink selection:bg-cyan selection:text-ink"
+  >
+    <!-- Shared Header (loaded from /partials/header.html) -->
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <article>
+        <header class="py-14 md:py-20 border-b border-ink/15">
+          <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <a
+              href="/blog.html"
+              class="inline-block font-mono text-xs uppercase tracking-wider text-ink/65 hover:text-cyan mb-6"
+            >
+              &larr; Back to all guides
+            </a>
+            <p
+              class="font-mono text-xs uppercase tracking-widest text-magenta font-semibold mb-3"
+            >
+              {{ page.category | default: "Print Guide" }} &middot; {{ page.date
+              | date: "%d %B %Y" }}
+            </p>
+            <h1
+              class="font-display font-bold text-3xl sm:text-5xl tracking-tight leading-[1.08] mb-5"
+            >
+              {{ page.title }}
+            </h1>
+            {% if page.excerpt %}
+            <p class="text-base sm:text-lg text-ink/70 leading-relaxed">
+              {{ page.excerpt }}
+            </p>
+            {% endif %}
+          </div>
+        </header>
+
+        {% if page.image %}
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
+          <div
+            class="crop-box bg-white border border-ink/20 rounded-xl overflow-hidden"
+          >
+            <img
+              src="{{ page.image }}"
+              alt="{{ page.title | escape }}"
+              class="w-full h-auto block"
+            />
+          </div>
+        </div>
+        {% endif %}
+
+        <div
+          class="post-content max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 text-base leading-relaxed text-ink/85"
+        >
+          {{ content }}
+        </div>
+      </article>
+
+      <section class="py-16 bg-ink text-paper border-t border-ink/15">
+        <div
+          class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5"
+        >
+          <span
+            class="font-mono text-xs uppercase tracking-widest text-yellow font-semibold"
+            >Start a Project</span
+          >
+          <h2
+            class="font-display font-bold text-3xl sm:text-4xl tracking-tight"
+          >
+            Ready to start your print job?
+          </h2>
+          <p
+            class="text-sm sm:text-base text-paper/75 max-w-lg mx-auto leading-relaxed"
+          >
+            Use our print configurator to see starting prices, or message us on
+            WhatsApp with your artwork for a confirmed quote.
+          </p>
+          <div class="flex flex-wrap justify-center gap-4 pt-2">
+            <a
+              class="inline-flex items-center gap-2 bg-cyan text-ink px-6 py-3.5 rounded-md font-mono text-xs font-bold uppercase tracking-wider hover:bg-yellow transition-colors"
+              href="/index.html#print"
+            >
+              Build your print job
+            </a>
+            <a
+              class="inline-flex items-center gap-2 border border-white/30 text-paper px-6 py-3.5 rounded-md font-mono text-xs uppercase tracking-wider hover:border-white transition-colors"
+              href="https://wa.me/447507135583"
+              target="_blank"
+              rel="noopener"
+            >
+              Chat on WhatsApp &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer (loaded from /partials/footer.html) -->
+    <div id="site-footer"></div>
+
+    <script src="/js/data.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>

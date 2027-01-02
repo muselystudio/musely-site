@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "branded-pens",
+    "name": "Branded Business Pens",
+    "specs": {
+      "penType": "Contour Pen — Coloured Rubber Grip",
+      "barrel": "White Sculptured Barrel (Push-Button)",
+      "colours": "White, Black, Red, Blue, Yellow, Green, Orange, Purple",
+      "sides": "Single Sided Barrel Print"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "contour_pen_ss_3_4d",
+        "name": "Contour Pen (Coloured Grip) — Single Sided (3-4 Working Days)",
+        "quantities": [
+          25,
+          50,
+          100,
+          250,
+          500
+        ],
+        "prices": {
+          "25": 18.99,
+          "50": 30.99,
+          "100": 54.99,
+          "250": 122.99,
+          "500": 210.99
+        },
+        "costs": {
+          "25": 11.72,
+          "50": 19.2,
+          "100": 34.15,
+          "250": 79.01,
+          "500": 135.66
+        }
+      },
+      {
+        "id": "contour_pen_ss_1d",
+        "name": "Contour Pen (Coloured Grip) — Single Sided (1 Working Day Express)",
+        "quantities": [
+          25,
+          50,
+          100,
+          250,
+          500
+        ],
+        "prices": {
+          "25": 20.99,
+          "50": 33.99,
+          "100": 60.99,
+          "250": 134.99,
+          "500": 231.99
+        },
+        "costs": {
+          "25": 12.9,
+          "50": 21.12,
+          "100": 37.57,
+          "250": 86.9,
+          "500": 149.23
+        }
+      }
+    ]
+  }
+]

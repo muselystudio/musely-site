@@ -1,0 +1,13 @@
+title: Musely Studio
+description: London-based UK print studio for business cards, flyers, booklets, banners, signage and custom apparel.
+url: https://muselystudio.com
+baseurl: ''
+
+markdown: kramdown
+permalink: /blog/:title/
+
+collections:
+  posts:
+    output: true
+plugins:
+  - jekyll-sitemap

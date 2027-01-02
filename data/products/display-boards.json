@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "display-boards",
+    "name": "Card Display Boards",
+    "specs": {
+      "size": "A4",
+      "stock": "2000mic Display Board",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "board_2000mic_a4_ss",
+        "name": "A4 2000mic Display Board — Single Sided",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "prices": {
+          "1": 29.99,
+          "2": 32.99,
+          "3": 35.99,
+          "4": 38.99,
+          "5": 42.99
+        },
+        "costs": {
+          "1": 18.26,
+          "2": 20.27,
+          "3": 22.27,
+          "4": 24.29,
+          "5": 26.28
+        }
+      }
+    ]
+  }
+]

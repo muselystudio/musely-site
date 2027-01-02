@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "selfie-frames",
+    "name": "Event Selfie Frames",
+    "specs": {
+      "size": "A1",
+      "stock": "3.5mm White Fluted Correx® by Corplex",
+      "turnaround": "3-4 Working Days"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "selfie_a1_correx_ss",
+        "name": "A1 3.5mm Fluted Correx® — Single Sided",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "prices": {
+          "1": 37.99,
+          "2": 46.99,
+          "3": 56.99,
+          "4": 66.99,
+          "5": 76.99,
+          "6": 87.99
+        },
+        "costs": {
+          "1": 23.38,
+          "2": 29.12,
+          "3": 35.14,
+          "4": 41.41,
+          "5": 47.99,
+          "6": 54.88
+        }
+      }
+    ]
+  }
+]

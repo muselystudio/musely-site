@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "window-graphics",
+    "name": "Window Vinyl & Graphics",
+    "specs": {
+      "size": "210mm x 297mm (A4)",
+      "shape": "Square",
+      "turnaround": "1 Working Day"
+    },
+    "currency": "GBP",
+    "options": [
+      {
+        "id": "transparent_adhesive_outside",
+        "name": "Transparent Adhesive Sticker Film — Facing Outside",
+        "quantities": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10
+        ],
+        "prices": {
+          "1": 54.99,
+          "2": 56.99,
+          "3": 60.99,
+          "4": 64.99,
+          "5": 66.99,
+          "10": 77.99
+        },
+        "costs": {
+          "1": 33.98,
+          "2": 34.54,
+          "3": 38.08,
+          "4": 40.2,
+          "5": 40.66,
+          "10": 48.61
+        }
+      }
+    ]
+  }
+]
